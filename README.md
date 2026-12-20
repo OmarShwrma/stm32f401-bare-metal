@@ -1,6 +1,5 @@
 # stm32f401-bare-metal
-Bare-Metal STM32F401 (Black Pill): Startup, Linker Script and Makefile for blinking the led with no HAL
-# Bare-Metal STM32F401 (Black Pill): Startup, Linker Script and Makefile
+# Bare-Metal STM32F401 (Black Pill): Startup, Linker Script and Makefile for blinking the led with no HAL
 
 A bare-metal C project for the STM32F401CCU6 "Black Pill", building it while following FastBit Embedded Brain Academy bare metal with out any HAL.
 
